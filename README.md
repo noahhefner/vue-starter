@@ -1,6 +1,11 @@
 # vue-starter
 
-Vue with router and Vuetify.
+My preferred Vue setup.
+
+Uses:
+- Vue Router
+- `npm-check-updates`
+- `pnpm`
 
 ## Project Setup
 

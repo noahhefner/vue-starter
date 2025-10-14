@@ -1,11 +1,7 @@
 <template>
-  <v-app>
-    <v-main>
-      <v-container class="mt-5">
-        <p>About Page</p>
-      </v-container>
-    </v-main>
-  </v-app>
+  <main>
+    <h1>About</h1>
+  </main>
 </template>
 
 <script setup>
